@@ -5,6 +5,8 @@ The dependencies of Fluid subdirectories were designed to be
    - recordio
    - platform
 
-1. framework (should be renamed runtime) depends on the elementary modules.
+1. Runtime modules that depend on the elementary modules.
+   - memory
+   - framework
 
 1. operators depend on framework
